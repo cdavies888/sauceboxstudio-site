@@ -38,6 +38,7 @@
     overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 16px;
     list-style: none;
   }
+  .screens.few { grid-auto-columns: minmax(180px, 240px); }
   .screens li { scroll-snap-align: start; margin: 0; max-width: none; }
   .screens figure { margin: 0; }
   .screens img {
@@ -74,6 +75,7 @@
   <nav class="toc" aria-label="On this page">
     <ol>
       <li><a href="#first-launch">Your first five minutes</a></li>
+      <li><a href="#groove">Sing over a groove</a></li>
       <li><a href="#map">How the app is laid out</a></li>
       <li><a href="#test">What we'd like you to test</a></li>
       <li><a href="#tips">Hidden controls</a></li>
@@ -85,20 +87,70 @@
   <section id="first-launch" aria-labelledby="first-launch-title">
     <h2 id="first-launch-title">Your first five minutes</h2>
     <ol>
+      <li><strong>Meet the crew.</strong> Sauce, Noodles, Spicy and Greeny welcome you to the studio and show you around: record, build your song, and we write down your lyrics for you. Tap <kbd>Next</kbd>, or <kbd>Skip</kbd> if you're in a hurry.</li>
       <li><strong>Allow the microphone</strong> when iOS asks. Saucebox can't record without it.</li>
       <li><strong>If a card asks you to choose Standard mic, do it.</strong> Voice Isolation is designed for phone calls. It cuts the quiet parts out of singing. Tap <kbd>Choose Standard Mic</kbd>, pick <kbd>Standard</kbd>, then <kbd>Continue</kbd>.</li>
       <li><strong>Tap the round red record button</strong> on the Recent screen. Sing or hum anything for 10 seconds.</li>
-      <li><strong>Tap stop and keep it</strong> (<kbd>Send to Take Bin</kbd>). That creates a new song with your take in it.</li>
-      <li><strong>Record two or three more takes</strong> in the same song using the Record button on the Take Bin tab.</li>
-      <li><strong>Open the Comp tab</strong>, tap <kbd>Add section</kbd> (a Verse, say), then drag a take from the Take Bin into it.</li>
-      <li><strong>Press play on the Comp tab.</strong> You'll hear your sections in order. That's the core loop.</li>
+      <li><strong>Tap stop and keep it</strong> (<kbd>Save take</kbd>). That creates a new song with your take in it.</li>
+      <li><strong>Record two or three more takes</strong> in the same song using the Record button on the Takes tab.</li>
+      <li><strong>Open the Arrange tab</strong>, tap <kbd>New Section</kbd> (a Verse, say), then drag a take from the Takes tab into it.</li>
+      <li><strong>Press play on the Arrange tab.</strong> You'll hear your sections in order. That's the core loop.</li>
     </ol>
+  </section>
+
+  <section id="groove" aria-labelledby="groove-title">
+    <h2 id="groove-title">Sing over a groove</h2>
+    <p>A groove is a backing track that plays while you sing. Saucebox has eleven built in, at least one for each style. You can also use your own audio file.</p>
+    <ol>
+      <li><strong>Open a song.</strong> The Guide track row is at the top of the Takes tab. It says <q>None</q> until you add one.</li>
+      <li><strong>Tap the Guide track row, then tap <kbd>Choose a groove</kbd>.</strong> Tap the play button on a groove to hear it. Tap <kbd>Use</kbd> to pick it. To use your own file, tap <kbd>Use my own track</kbd>.</li>
+      <li><strong>If the groove is in another key or tempo, tap <kbd>Change</kbd></strong> to set the song to match it. The click then plays in time with it. Tap <kbd>Cancel</kbd> to keep your old guide track.</li>
+      <li><strong>The groove now shows in the row.</strong> Tap its play button to hear it.</li>
+      <li><strong>Tap record.</strong> The groove shows as a lane under the take.</li>
+      <li><strong>To start later in the groove, drag the lane to the left</strong> before you record. It stops on the nearest bar, and the lane shows where the take starts. Drag right to go back.</li>
+      <li><strong>Tap the red button.</strong> After the count-in, the groove plays from that point and your take lines up with it.</li>
+    </ol>
+    <p>To change the groove, tap its name in the row, or tap the groove lane on the record screen. To remove it, use song settings. The speaker button mutes the groove.</p>
+    <ul class="screens few">
+      <li><figure>
+        <picture>
+          <source srcset="screens/guiderow-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="screens/guiderow-light.webp" width="660" height="1434" loading="lazy"
+               alt="The Takes tab with the Guide track row at the top. A menu under it offers Choose a groove and Use my own track">
+        </picture>
+        <figcaption><strong>Tap the Guide track row</strong>Pick a groove or your own file.</figcaption>
+      </figure></li>
+      <li><figure>
+        <picture>
+          <source srcset="screens/groove-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="screens/groove-light.webp" width="660" height="1434" loading="lazy"
+               alt="Choose a groove: a list of backing tracks, each with a play button, style, key and tempo, and a Use button">
+        </picture>
+        <figcaption><strong>Choose a groove</strong>Tap play to hear it, then Use.</figcaption>
+      </figure></li>
+      <li><figure>
+        <picture>
+          <source srcset="screens/cue-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="screens/cue-light.webp" width="660" height="1434" loading="lazy"
+               alt="The record screen with the groove lane under the take. The lane reads Drag to move, 0:12">
+        </picture>
+        <figcaption><strong>Pick the start</strong>Drag the groove lane. The take starts from that point.</figcaption>
+      </figure></li>
+    </ul>
   </section>
 
   <section id="map" aria-labelledby="map-title">
     <h2 id="map-title">How the app is laid out</h2>
     <p class="meta">Swipe sideways to see each screen.</p>
     <ul class="screens">
+      <li><figure>
+        <picture>
+          <source srcset="screens/tour-dark.webp" media="(prefers-color-scheme: dark)">
+          <img src="screens/tour-light.webp" width="660" height="1434" loading="lazy"
+               alt="The first-launch tour: Sauce, Noodles, Spicy and Greeny wave hello above the words Welcome to the studio">
+        </picture>
+        <figcaption><strong>Tour</strong>The crew shows you around on first launch.</figcaption>
+      </figure></li>
       <li><figure>
         <picture>
           <source srcset="screens/library-dark.webp" media="(prefers-color-scheme: dark)">
@@ -119,25 +171,25 @@
         <picture>
           <source srcset="screens/takebin-dark.webp" media="(prefers-color-scheme: dark)">
           <img src="screens/takebin-light.webp" width="660" height="1434" loading="lazy"
-               alt="The Take Bin tab: a song's takes, each with its waveform and a play button">
+               alt="The Takes tab: a song's takes, each with its waveform and a play button">
         </picture>
-        <figcaption><strong>3. Take Bin</strong>New takes wait here. Hold one for more options.</figcaption>
+        <figcaption><strong>3. Takes</strong>New takes wait here. Hold one for more options.</figcaption>
       </figure></li>
       <li><figure>
         <picture>
           <source srcset="screens/comp-dark.webp" media="(prefers-color-scheme: dark)">
           <img src="screens/comp-light.webp" width="660" height="1434" loading="lazy"
-               alt="The Comp tab: Add section at the top, then Intro, Verse and Chorus sections with their takes, and a large play button">
+               alt="The Arrange tab: a progress card, New Section, then Intro and Verse sections with their takes, and a large play button">
         </picture>
-        <figcaption><strong>4. Comp</strong>Sections in order. Drag takes in, then play the whole song.</figcaption>
+        <figcaption><strong>4. Arrange</strong>Sections in order. Drag takes in, then play the whole song.</figcaption>
       </figure></li>
       <li><figure>
         <picture>
           <source srcset="screens/lyricpad-dark.webp" media="(prefers-color-scheme: dark)">
           <img src="screens/lyricpad-light.webp" width="660" height="1434" loading="lazy"
-               alt="The Lyric Pad tab: each section's takes with the words Saucebox heard and a syllable count per line">
+               alt="The Lyrics tab: each section's takes with the words Saucebox heard and a syllable count per line">
         </picture>
-        <figcaption><strong>5. Lyric Pad</strong>The words it heard, with syllables per line.</figcaption>
+        <figcaption><strong>5. Lyrics</strong>The words it heard, with syllables per line.</figcaption>
       </figure></li>
     </ul>
     <dl>
@@ -146,16 +198,16 @@
       <dt>Inside a song: four tabs along the bottom</dt>
       <dd>
         <ul>
-          <li><strong>Take Bin</strong> lists every take that isn't in the arrangement yet. Play, rename, trim, re-record.</li>
-          <li><strong>Comp</strong> is the arrangement. Add sections, drag takes into them, reorder, and play the whole thing.</li>
-          <li><strong>Lyric Pad</strong> shows the words for each take, grouped by section. Saucebox writes down what it hears, and you can edit it.</li>
+          <li><strong>Takes</strong> lists every take that isn't in the arrangement yet. Play, rename, trim, re-record.</li>
+          <li><strong>Arrange</strong> is the arrangement. Add sections, drag takes into them, reorder, and play the whole thing.</li>
+          <li><strong>Lyrics</strong> shows the words for each take, grouped by section. Saucebox writes down what it hears, and you can edit it.</li>
           <li><strong>Share</strong> lets you add tags and session notes, then send the song (audio plus arrangement) as one package.</li>
         </ul>
       </dd>
       <dt>Top of a song</dt>
-      <dd>Song settings (key, tempo, guide track), and the Tuner.</dd>
+      <dd>Song settings (key, tempo, guide track), and the Tuner. For a guide track, pick one of the built-in backing tracks or use your own.</dd>
       <dt>The record screen</dt>
-      <dd>Count-in and click follow the song's tempo. <kbd>Retake</kbd> throws an attempt away and starts again. <kbd>✕</kbd> cancels. An orange pill means Voice Isolation is on; tap it to switch.</dd>
+      <dd>Count-in and click follow the song's tempo. With a groove, drag its lane to choose where the take starts. <kbd>Retake</kbd> throws an attempt away and starts again. <kbd>✕</kbd> cancels. An orange pill means Voice Isolation is on; tap it to switch.</dd>
     </dl>
   </section>
 
@@ -169,7 +221,7 @@
     </div>
     <div class="card">
       <h3>2. Build a rough song</h3>
-      <p>Make a song with at least two sections (Verse, Chorus) and two takes in each. Reorder them. Play the Comp from the top.</p>
+      <p>Make a song with at least two sections (Verse, Chorus) and two takes in each. Reorder them. Play the arrangement from the top.</p>
     </div>
     <div class="card">
       <h3>3. Fix a bad take</h3>
@@ -177,11 +229,11 @@
     </div>
     <div class="card">
       <h3>4. Swap a take in the arrangement</h3>
-      <p>In the Comp tab, hold a Take Bin take and choose <kbd>Put in arrangement…</kbd> to replace one that's already in a section. Try <kbd>Undo</kbd>.</p>
+      <p>In the Arrange tab, hold a take and choose <kbd>Put in arrangement…</kbd> to replace one that's already in a section. Try <kbd>Undo</kbd>.</p>
     </div>
     <div class="card">
       <h3>5. Words and pitch</h3>
-      <p>Check the Lyric Pad. Did it catch your words? Open the Tuner and sing a note.</p>
+      <p>Check the Lyrics tab. Did it catch your words? Open the Tuner and sing a note.</p>
     </div>
     <div class="card">
       <h3>6. Send it</h3>
@@ -192,7 +244,7 @@
   <section id="tips" aria-labelledby="tips-title">
     <h2 id="tips-title">Hidden controls</h2>
     <ul>
-      <li><strong>Hold</strong> a take's name for Rename, Re-record, Put in arrangement, Return to Take Bin and Delete.</li>
+      <li><strong>Hold</strong> a take's name for Rename, Re-record, Put in arrangement, Return to Takes and Delete.</li>
       <li><strong>Swipe</strong> a song on the Recent screen for Favourite, Lock and Delete.</li>
       <li><strong>Lock</strong> protects a song or take from edits. Locked items are greyed out and their menus hide editing actions.</li>
       <li>The <kbd>⋯</kbd> next to a section name moves it, renames it, or adds and removes bars.</li>
@@ -205,7 +257,7 @@
     <ul>
       <li>If you turned the microphone off for Saucebox, the record button won't tell you why yet. Turn it back on in <strong>Settings › Saucebox</strong>.</li>
       <li>A take whose audio file is missing doesn't show a clear "missing" state yet.</li>
-      <li>Your songs live only on this iPhone. There's no iCloud sync or backup yet, so don't keep anything here you can't lose.</li>
+      <li>Songs back up to your own iCloud. Tap <kbd>?</kbd> on the Recent screen, then <kbd>Backup</kbd>. There's no sync between devices yet.</li>
     </ul>
   </section>
 
